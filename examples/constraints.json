@@ -1,0 +1,11 @@
+{
+  "room": {"width": 5.4, "depth": 4.6, "height": 2.9},
+  "keep_clear": [[-0.6,-2.3,0.6,-1.1]],
+  "requests": [
+    {"id": "writer-desk", "asset": "desk", "anchor": "edge"},
+    {"id": "writer-chair", "asset": "chair", "anchor": "middle", "near": "writer-desk", "distance": 1.0, "face_to": true},
+    {"id": "bookshelf", "asset": "shelf", "anchor": "edge"},
+    {"id": "tea-table", "asset": "stool", "anchor": "middle", "near": "writer-chair", "distance": 1.0}
+  ],
+  "decor": [{"id":"rug","asset":"rug","xy":[0,0]}]
+}

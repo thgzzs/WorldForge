@@ -1,0 +1,97 @@
+{
+  "wallHeight": 2.9,
+  "rooms": [
+    {
+      "id": "study",
+      "floorPolygon": [
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 5.4,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 5.4,
+          "y": 0,
+          "z": 4.6
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 4.6
+        }
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "assetId": "local-desk",
+      "position": {
+        "x": 1.2,
+        "y": 0.385,
+        "z": 0.8
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "assetId": "local-chair",
+      "position": {
+        "x": 1.2,
+        "y": 0.5,
+        "z": 1.82
+      },
+      "rotation": {
+        "x": 0,
+        "y": 180,
+        "z": 0
+      }
+    },
+    {
+      "assetId": "local-shelf",
+      "position": {
+        "x": 4.34,
+        "y": 1,
+        "z": 0.42
+      },
+      "rotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    {
+      "assetId": "khronos-water-bottle",
+      "position": {
+        "x": 1.68,
+        "y": 0.88,
+        "z": 0.71
+      },
+      "rotation": {
+        "x": 0,
+        "y": 30,
+        "z": 0
+      }
+    },
+    {
+      "assetId": "kenney-display-coin",
+      "position": {
+        "x": 1.06,
+        "y": 0.808,
+        "z": 0.66
+      },
+      "rotation": {
+        "x": 0,
+        "y": 15,
+        "z": 0
+      }
+    }
+  ]
+}

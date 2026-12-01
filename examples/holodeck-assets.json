@@ -1,0 +1,24 @@
+{
+  "local-desk": {
+    "asset": "desk",
+    "origin_to_floor": 0.385
+  },
+  "local-chair": {
+    "asset": "chair",
+    "origin_to_floor": 0.5
+  },
+  "local-shelf": {
+    "asset": "shelf",
+    "origin_to_floor": 1
+  },
+  "khronos-water-bottle": {
+    "asset": "water-bottle",
+    "origin_to_floor": 0.11,
+    "height": 0.22
+  },
+  "kenney-display-coin": {
+    "asset": "kenney-coin",
+    "origin_to_floor": 0.038,
+    "height": 0.076
+  }
+}
